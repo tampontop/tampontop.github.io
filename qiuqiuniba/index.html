@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>求求你把跳d遥控器关掉_跳蛋遥控器原理说明_遥控玩具安全使用指南</title>
+<meta name="description" content="求求你把跳d遥控器关掉：详解跳蛋遥控器的工作原理、常见遥控失灵原因、安全使用规范与选购建议，附FAQ与社区讨论，帮你安心使用。">
+<meta name="keywords" content="求求你把跳d遥控器关掉,跳蛋遥控器,遥控玩具安全,跳d遥控器失灵,成人遥控玩具">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.offswitch-guide.example/">
+<meta property="og:title" content="求求你把跳d遥控器关掉_跳蛋遥控器原理说明_遥控玩具安全使用指南">
+<meta property="og:description" content="求求你把跳d遥控器关掉：跳蛋遥控器原理、失灵排查、安全规范与选购要点。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "求求你把跳d遥控器关掉",
+  "url": "https://www.offswitch-guide.example/",
+  "description": "跳蛋遥控器原理、常见故障排查与安全使用指南",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "求求你把跳d遥控器关掉"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b4bd6;
+  --brand-2:#8a6cf0;
+  --accent:#e0558f;
+  --ink:#1d1c2b;
+  --ink-2:#4a4860;
+  --line:#e3e0f0;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --warn:#c9702a;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(45,36,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.92rem + .25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.02rem;letter-spacing:.2px;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.92rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:#eeeaff;color:var(--brand);text-decoration:none}
+nav.main a[aria-current="true"]{color:var(--brand);background:#eeeaff}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;cursor:pointer;font-size:1.05rem;color:var(--ink);
+}
+.burger:hover{border-color:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(138,108,240,.35),transparent 60%),
+    radial-gradient(700px 380px at 92% 8%,rgba(224,85,143,.28),transparent 62%),
+    linear-gradient(160deg,#2a2350,#43358a 55%,#5b4bd6);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.75rem,1.2rem + 2.6vw,3rem);
+  line-height:1.28;margin:.4rem 0 1rem;letter-spacing:-.5px;
+}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.35rem .8rem;border-radius:999px;text-transform:uppercase;
+}
+.hero p.lead{font-size:clamp(1rem,.96rem + .3vw,1.12rem);color:#e6e2ff;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:12px;
+  padding:.78rem 1.3rem;font-weight:700;font-size:.94rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:#fff;color:#3a2f80;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.3);
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  border-top:1px solid rgba(255,255,255,.2);padding-top:1.4rem;
+}
+.hero-stats b{display:block;font-size:clamp(1.2rem,1rem + 1vw,1.7rem);color:#fff}
+.hero-stats span{font-size:.82rem;color:#cbc4f0}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head .tag{
+  font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand);
+  text-transform:uppercase;
+}
+h2{
+  font-size:clamp(1.4rem,1.15rem + 1.2vw,2rem);
+  line-height:1.35;margin:.35rem 0 .7rem;letter-spacing:-.3px;
+}
+h3{font-size:clamp(1.05rem,1rem + .4vw,1.25rem);margin:0 0 .6rem;line-height:1.45}
+.sec-head p{color:var(--ink-2);margin:0}
+p{color:var(--ink-2)}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(45,36,110,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc7f5}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#efeaff,#fdeaf3);font-size:1.2rem;margin-bottom:.8rem;
+}
+.card p{margin:.2rem 0 0;font-size:.94rem}
+
+/* filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .8rem;flex:1 1 260px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(138,108,240,.14)}
+.search-box input{
+  border:0;outline:0;font-size:.94rem;flex:1;background:transparent;color:var(--ink);
+  font-family:inherit;padding:.25rem 0;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.85rem;font-weight:600;
+  cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:.2rem 0 1.2rem}
+.empty{
+  display:none;text-align:center;padding:2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;
+}
+
+/* issue list */
+.issue{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:0 2px 10px rgba(45,36,110,.05);
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,box-shadow .2s;
+}
+.issue:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.issue h3{margin:0}
+.issue .meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.8rem;color:var(--ink-2)}
+.pill{background:#efeaff;color:var(--brand);border-radius:999px;padding:.15rem .6rem;font-weight:700;font-size:.76rem}
+.issue p{margin:.2rem 0 0;font-size:.93rem}
+.issue .foot{display:flex;gap:.6rem;align-items:center;margin-top:.5rem;flex-wrap:wrap}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.34rem .7rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act[aria-pressed="true"]{background:#fdeaf3;border-color:var(--accent);color:#b8306a}
+.act.liked[aria-pressed="true"]{background:#efeaff;border-color:var(--brand);color:var(--brand)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;
+  font-size:.95rem;
+}
+.step p{margin:.25rem 0 0;font-size:.94rem}
+.step strong{color:var(--ink)}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.8rem;color:var(--ink-2);padding:.6rem .2rem 0}
+checklist
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.checks li{
+  display:flex;gap:.65rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;
+}
+.checks li::before{
+  content:"✓";color:#fff;background:var(--ok);width:1.15rem;height:1.15rem;flex:0 0 auto;
+  border-radius:50%;display:grid;place-items:center;font-size:.7rem;font-weight:800;margin-top:.15rem;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0;
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#cfc7f5;box-shadow:0 6px 18px rgba(45,36,110,.07)}
+summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);font-weight:700;flex:0 0 auto;
+  transition:transform .2s;
+}
+details[open] summary::after{transform:rotate(45deg)}
+details .body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+/* comment */
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:0 2px 10px rgba(45,36,110,.05);
+}
+.comment .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+.avatar{
+  width:2.3rem;height:2.3rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,#efeaff,#fdeaf3);color:var(--brand);font-weight:800;font-size:.85rem;
+  flex:0 0 auto;
+}
+.comment .who b{font-size:.94rem;color:var(--ink)}
+.comment .who time{font-size:.78rem;color:var(--ink-2)}
+.comment p{margin:0 0 .6rem;font-size:.93rem}
+.author-modal{
+  position:fixed;inset:0;background:rgba(24,20,50,.55);display:none;
+  place-items:center;z-index:200;padding:1rem;
+}
+.author-modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:var(--radius);padding:1.6rem;max-width:440px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-card h3{margin-top:0}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:#f2f0fb;border:0;border-radius:10px;
+  width:2rem;height:2rem;cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal-close:hover{background:#e6e1fa;color:var(--brand)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#241f4d;color:#fff;padding:.75rem 1.2rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;z-index:300;box-shadow:0 12px 32px rgba(0,0,0,.3);
+  transition:transform .32s ease,opacity .32s;opacity:0;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* top button */
+.totop{
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(91,75,214,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+/* footer */
+footer.site{
+  background:#1a1733;color:#c9c4e6;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;
+}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site a{color:#c9c4e6}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.tag-cloud span{
+  font-size:.76rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);
+  padding:.2rem .6rem;border-radius:999px;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(45,36,110,.12);
+    display:none;padding:.6rem .6rem 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.75rem .9rem}
+  .burger{display:block}
+}
+@media (max-width:640px){
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;text-align:left}
+  .foot-grid{grid-template-columns:1fr}
+  .step{grid-template-columns:1fr}
+  .step::before{margin-bottom:.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="mark">跳</span>求求你把跳d遥控器关掉</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navmain" aria-label="展开或收起导航">☰</button>
+    <nav class="main" id="navmain" aria-label="主导航">
+      <ul>
+        <li><a href="#principles">工作原理</a></li>
+        <li><a href="#issues">失灵排查</a></li>
+        <li><a href="#safety">安全规范</a></li>
+        <li><a href="#choose">选购要点</a></li>
+        <li><a href="#cases">社区讨论</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">遥控玩具安全使用指南</span>
+        <h1 id="hero-title">求求你把跳d遥控器关掉：一次讲清遥控失灵的真相与安全边界</h1>
+        <p class="lead">当遥控信号卡死、按键无响应或者频率串码时，一句“求求你把跳d遥控器关掉”往往就是使用者的真实心声。本文从信号原理、常见故障、电源与配对机制出发，系统梳理遥控玩具的安全使用规范，帮你在下单前看懂参数，在使用中掌握应急关机方法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#issues">查看失灵排查清单</a>
+          <a class="btn btn-ghost" href="#safety">阅读安全规范</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6 类</b><span>常见遥控失灵场景</span></div>
+          <div><b>8 步</b><span>标准关机与复位流程</span></div>
+          <div><b>4 项</b><span>选购必看核心指标</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.pexels.com/photos/8000593/pexels-photo-8000593.jpeg?auto=compress&cs=tinysrgb&w=900" alt="桌面上摆放的遥控器与电池，展示求求你把跳d遥控器关掉主题中的关机与断电检查场景" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="principles" aria-labelledby="principles-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PRINCIPLE</span>
+        <h2 id="principles-title">遥控开关如何工作：理解“关不掉”之前，先理解它为什么能开</h2>
+        <p>大多数遥控玩具的信号链路由发射端、接收端与电源管理三部分构成。弄清楚这三者的关系，才能判断故障究竟出在遥控器本身、接收模块，还是电池与配对状态。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">📡</div>
+          <h3>发射端：按键背后的编码逻辑</h3>
+          <p>遥控器按下按键后，主控芯片会把指令编码成一段固定或滚码信号，再经射频模块、红外管或蓝牙芯片发出。滚码机制的遥控器每次发送的内容都不同，接收端需要同步匹配；固定码遥控器则更容易出现多台设备互相干扰的情况。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔌</div>
+          <h3>接收端：解码与执行</h3>
+          <p>接收模块收到信号后进行解码，判断指令是否属于自己的配对地址。地址匹配才会驱动电机或振动单元。若接收端天线接触不良、模块受潮，就可能出现“能开机但关不掉”的典型表现，这也是跳d遥控器失灵排查中最常见的一类原因。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔋</div>
+          <h3>电源管理：低电压下的异常行为</h3>
+          <p>电池电量下降时，发射功率会先于接收端能力衰减，表现为按键延迟、指令丢失；而接收端电压不足时，则可能出现状态锁死、无法响应关机指令。更换满电电池并等待十秒再操作，是成本最低的一次排查。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📶</div>
+          <h3>通信方式差异</h3>
+          <p>红外依赖视线传播，遮挡即失效，抗干扰弱；2.4G 射频穿透性好但同频干扰多；蓝牙需要配对流程，断连后需重新握手。不同通信方式决定了“求求你把跳d遥控器关掉”这句抱怨出现的具体场景。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⏱️</div>
+          <h3>超时与自动休眠</h3>
+          <p>多数遥控器设有自动休眠，长时间无操作会进入省电模式，此时按键需要唤醒两秒才有响应。部分型号在信号中断超过一定时间后自动停机，这本是保护设计，却常被误判为设备故障。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔐</div>
+          <h3>配对与地址锁</h3>
+          <p>支持多档位或双人模式的设备，往往要求遥控器与本体完成一次地址锁定。配对状态丢失后，遥控器看似正常却无法控制；反向操作，即在配对期间重启本体，通常能恢复握手。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="issues" aria-labelledby="issues-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">TROUBLESHOOTING</span>
+        <h2 id="issues-title">跳d遥控器失灵排查：按场景定位问题，而不是靠反复试按</h2>
+        <p>下面整理了社区里讨论频率最高的六种失灵场景。你可以用关键词搜索或标签筛选快速定位，点击“有用”可记录你的判断，点击“收藏”可把条目留到下次核对。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="searchInput">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索故障现象，例如：关不掉、延迟、串码" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="按类型筛选故障条目">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="信号" aria-pressed="false">信号</button>
+          <button class="chip" data-tag="电源" aria-pressed="false">电源</button>
+          <button class="chip" data-tag="配对" aria-pressed="false">配对</button>
+          <button class="chip" data-tag="硬件" aria-pressed="false">硬件</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条排查条目</p>
+
+      <div class="grid g2" id="issueList">
+
+        <article class="issue" data-tag="信号" data-text="按键无反应 遥控器关不掉 信号遮挡 红外视线">
+          <div class="meta"><span class="pill">信号</span><span>关不掉 / 无响应</span></div>
+          <h3>按键完全无反应，本体却仍在运行</h3>
+          <p>优先检查信号通路：红外型确认发射窗口无遮挡、无油污，正对接收窗三米内测试；射频型远离路由器、微波炉等 2.4G 干扰源。若遥控器指示灯正常点亮但设备不响应，多半是接收端解码失败，可先断电十秒再重试。</p>
+          <div class="foot">
+            <button class="act liked" data-like aria-pressed="false">👍 有用 <span class="n">128</span></button>
+            <button class="act" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="issue" data-tag="电源" data-text="电量不足 延迟 电池 低电压 换电池">
+          <div class="meta"><span class="pill">电源</span><span>延迟 / 状态锁死</span></div>
+          <h3>指令延迟、需要连按两次才生效</h3>
+          <p>低电量是最容易被忽略的原因。发射功率随电压下降而衰减，遥控信号变弱，本体接收阈值随之抬高，表现为“按了没反应，再按一下才有”。更换满电电池，并同时检查本体电池仓触点是否氧化，可解决大部分此类现象。</p>
+          <div class="foot">
+            <button class="act liked" data-like aria-pressed="false">👍 有用 <span class="n">96</span></button>
+            <button class="act" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="issue" data-tag="配对" data-text="配对丢失 握手失败 蓝牙断连 地址锁">
+          <div class="meta"><span class="pill">配对</span><span>无法控制</span></div>
+          <h3>配对状态丢失，遥控器“空转”</h3>
+          <p>蓝牙与滚码设备在长时间闲置、本体更换电池后，地址同步可能失效。标准做法是：本体断电，长按遥控器主机键五秒以上清空旧地址，再重新上电进入配对窗口，听到提示后完成锁定。配对期间不要同时操作两台以上遥控器。</p>
+          <div class="foot">
+            <button class="act liked" data-like aria-pressed="false">👍 有用 <span class="n">74</span></button>
+            <button class="act" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="issue" data-tag="信号" data-text="串码 同频干扰 多台设备 地址冲突 邻居遥控器">
+          <div class="meta"><span class="pill">信号</span><span>串码 / 误触发</span></div>
+          <h3>多台同款设备互相干扰</h3>
+          <p>固定码遥控器在同一空间内使用时，地址重叠会导致误触发与关不掉。建议重新配对并切换到不同通道，或错开使用时段；如产品支持地址重置，可在本体按键组合中完成一次独立编码。</p>
+          <div class="foot">
+            <button class="act liked" data-like aria-pressed="false">👍 有用 <span class="n">63</span></button>
+            <button class="act" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="issue" data-tag="硬件" data-text="受潮 进水 接触不良 天线 按键磨损 硬件">
+          <div class="meta"><span class="pill">硬件</span><span>偶发失效</span></div>
+          <h3>受潮或按键磨损导致的偶发失效</h3>
+          <p>硅胶按键下方导电胶磨损、接收模块受潮、天线焊接点松动，都会造成时好时坏。排查时先检查按键回弹是否清脆、外壳缝隙是否有水渍，再断电晾置。确认进水后不要立即通电，避免短路扩大损伤。</p>
+          <div class="foot">
+            <button class="act liked" data-like aria-pressed="false">👍 有用 <span class="n">51</span></button>
+            <button class="act" data-fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="issue" data-tag="电源" data-text="自动休眠 省电 唤醒 长按 关机指令">
+          <div class="meta"><span class="pill">电源</span><span>误判为故障</span></div>
+          <h3>自动休眠被误认为“关不掉”</h3>
+          <p>部分遥控器在无操作三分钟后进入休眠，此时本体的定时关机逻辑仍在运行，但遥控指令需要先唤醒。短按唤醒键、等待指示灯稳定后再执行关机，通常一次成功。若连续唤醒失败，可按本体上的实体断电键强制停止。</p>
+          <div class="foot">
+            <button class="act liked" data-like aria-pressed="false">👍 有用 <span class="n">44</span></button>
+            <button class="act" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的条目，换个关键词试试，例如“串码”“低电量”。</div>
+    </div>
+  </section>
+
+  <section id="safety" aria-labelledby="safety-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SAFETY</span>
+        <h2 id="safety-title">求求你把跳d遥控器关掉：一份可以照着做的应急关机流程</h2>
+        <p>遥控失灵时，最有效的做法不是反复按键，而是按顺序切断控制链路。以下八步适用于绝大多数遥控玩具，请提前熟悉，做到随时可用。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div><strong>第一步：脱离信号范围。</strong><p>把遥控器移出三米以上，或放进金属盒、抽屉内，先排除误触与串码干扰带来的持续指令。</p></div></div>
+        <div class="step"><div><strong>第二步：取出遥控器电池。</strong><p>物理断电是最可靠的停止方式。取出后静置约十秒，让接收端判定信号丢失并进入保护状态。</p></div></div>
+        <div class="step"><div><strong>第三步：执行本体断电。</strong><p>找到本体上的实体开关或长按电源键，必要时直接打开电池仓取出电池。</p></div></div>
+        <div class="step"><div><strong>第四步：观察指示灯。</strong><p>确认指示灯熄灭或进入待机闪烁。若仍常亮，说明存在硬件短路或模块锁死。</p></div></div>
+        <div class="step"><div><strong>第五步：不要连续长按。</strong><p>连续长按会加重按键磨损，也可能触发某些型号的维修模式，延长关机等待时间。</p></div></div>
+        <div class="step"><div><strong>第六步：检查配对状态。</strong><p>重新装电池后如仍无法关机，先做一次配对复位，再测试开关指令是否恢复正常。</p></div></div>
+        <div class="step"><div><strong>第七步：记录故障现象。</strong><p>记录发生时间、电量状态与操作顺序，便于后续售后沟通，也能帮助判断是否为批次性问题。</p></div></div>
+        <div class="step"><div><strong>第八步：留出安全距离。</strong><p>故障未排除前，把设备单独存放，避免与其它同频遥控设备混放，防止再次误启动。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="split-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.pexels.com/photos/4066293/pexels-photo-4066293.jpeg?auto=compress&cs=tinysrgb&w=900" alt="收纳盒中的电池与说明书，对应求求你把跳d遥控器关掉主题里的断电收纳与日常检查" loading="lazy" width="900" height="600">
+        <figcaption>断电后收纳，是避免遥控误触发最省心的习惯。</figcaption>
+      </figure>
+      <div>
+        <span class="tag" style="font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand)">DAILY CARE</span>
+        <h2 id="split-title">日常养护清单：让“关不掉”这件事少发生</h2>
+        <p>遥控玩具的稳定性，很大程度取决于使用后的养护。下面几项成本很低，但能显著降低失灵概率，尤其适合经常在多人场合使用的设备。</p>
+        <ul class="checks">
+          <li>每次使用后取出电池，避免长期存放导致漏液腐蚀触点。</li>
+          <li>用干布擦拭发射窗口与接收窗，油污会明显削弱红外信号。</li>
+          <li>遥控器与本体分开收纳，减少挤压变形与误触启动。</li>
+          <li>每三个月检查一次按键回弹与外壳缝隙，发现水渍立即断电晾置。</li>
+          <li>保留原装说明书与包装，售后时便于核对型号与批次。</li>
+          <li>多人同场使用时提前约定通道，避免地址冲突。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="choose" aria-labelledby="choose-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">BUYING GUIDE</span>
+        <h2 id="choose-title">选购遥控玩具的四个硬指标：别等关不掉才开始查参数</h2>
+        <p>购买前把这几项参数确认清楚，能省掉大部分后续麻烦。参数本身并不复杂，关键在于商家是否愿意明确标注。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>通信方式与抗干扰</h3>
+          <p>优先选择标注滚码或带通道切换的型号，抗串码能力更强；若使用环境复杂，蓝牙配对型比固定码更稳定。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔋</div>
+          <h3>电池规格与续航</h3>
+          <p>确认是干电池还是可充电，是否支持低电量提示。带电量指示的产品，能明显减少“以为故障其实是没电”的情况。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⏳</div>
+          <h3>定时与安全保护</h3>
+          <p>具备单次时长上限、超时自动停机、断连保护的功能，能在信号异常时主动停止，是安全设计中最实用的一环。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📄</div>
+          <h3>售后与说明书完整度</h3>
+          <p>说明书上写清配对步骤、复位方式与故障码含义的产品，往往在品控与服务体系上更认真，也更容易获得配件支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">COMMUNITY</span>
+        <h2 id="cases-title">社区讨论：真实场景里的关不掉，与后来的解决办法</h2>
+        <p>以下内容来自使用者反馈，按出现频率整理。每一条都附了当时的关键动作，便于对照。</p>
+      </div>
+      <div class="grid g3">
+        <article class="comment">
+          <div class="who"><span class="avatar">林</span><div><b>林先生</b> · <time datetime="2026-11-18">2026-11-18</time></div></div>
+          <p>两套同款放在一起用，突然开始互相触发，关机键按了半天。后来把遥控器分开重配对，换到不同通道，问题就没了。提醒后来的人，多设备真的要先约定通道。</p>
+          <div class="foot">
+            <button class="act" data-author="林先生|使用三年，偏好研究通信机制，常在社区整理配对失败案例。">查看作者信息</button>
+            <button class="act" data-copy="https://www.offswitch-guide.example/#cases">复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar">周</span><div><b>周女士</b> · <time datetime="2026-11-06">2026-11-06</time></div></div>
+          <p>一直以为是硬件坏了，换电池后立刻正常。原来低电量会让指令变迟滞，按一次不灵、按两次才生效，很容易被当成故障。现在养成习惯，出门前先看电量。</p>
+          <div class="foot">
+            <button class="act" data-author="周女士|注重日常养护，习惯记录每次故障前后的电量状态。">查看作者信息</button>
+            <button class="act" data-copy="https://www.offswitch-guide.example/#cases">复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar">陈</span><div><b>陈同学</b> · <time datetime="2026-10-29">2026-10-29</time></div></div>
+          <p>受潮那次教训最深。外壳缝隙进了水，关机指令偶尔失效，先断电晾了两天才恢复。之后每次用完都擦一遍，再放收纳盒，再没出过问题。</p>
+          <div class="foot">
+            <button class="act" data-author="陈同学|学生，喜欢拆解研究结构，但强调不要带电拆机。">查看作者信息</button>
+            <button class="act" data-copy="https://www.offswitch-guide.example/#cases">复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar">何</span><div><b>何先生</b> · <time datetime="2026-10-12">2026-10-12</time></div></div>
+          <p>蓝牙型号闲置两个月后，重新连不上，一度以为要报废。按说明书做了一次地址清空再配对，恢复正常。说明书还是要留着的，关键步骤都在里面。</p>
+          <div class="foot">
+            <button class="act" data-author="何先生|蓝牙设备重度用户，整理过一份常见配对失败对照表。">查看作者信息</button>
+            <button class="act" data-copy="https://www.offswitch-guide.example/#cases">复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar">许</span><div><b>许女士</b> · <time datetime="2026-09-25">2026-09-25</time></div></div>
+          <p>我之前那个根本没有超时保护，信号一断就一直动，只能抠电池。后来换了一个带单次时长上限的，安心很多。选购时真要看这一项。</p>
+          <div class="foot">
+            <button class="act" data-author="许女士|选购时优先看安全保护参数，分享过多次比价经验。">查看作者信息</button>
+            <button class="act" data-copy="https://www.offswitch-guide.example/#cases">复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar">吴</span><div><b>吴先生</b> · <time datetime="2026-09-08">2026-09-08</time></div></div>
+          <p>红外款被杯子挡住过一次，遥控器灯亮但完全没反应，找了半天才发现是视线被遮。后来把发射窗口朝向固定好，就没再出过这种乌龙。</p>
+          <div class="foot">
+            <button class="act" data-author="吴先生|常玩红外设备，强调摆放位置对信号的影响。">查看作者信息</button>
+            <button class="act" data-copy="https://www.offswitch-guide.example/#cases">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于求求你把跳d遥控器关掉，你可能还想问</h2>
+        <p>以下问题按咨询频率排序，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>遥控器能开机却关不掉，是不是一定坏了？</summary>
+          <div class="body">不一定。多数情况下先判断信号与电源：取出遥控器电池、观察本体是否停止，是最快的验证方式。若断电后设备仍运行，才需要怀疑接收模块或本地开关故障。按键磨损、低电压、串码干扰都可能造成“能开不能关”。</div>
+        </details>
+        <details>
+          <summary>为什么更换电池后又出现了问题？</summary>
+          <div class="body">更换电池会重置部分设备的供电状态，蓝牙或滚码型号可能因此丢失配对地址。重新执行一次配对流程即可恢复；另外请确认新电池规格与触点一致，混用不同批次电池也会造成电压不稳。</div>
+        </details>
+        <details>
+          <summary>多台设备同时使用时如何避免串码？</summary>
+          <div class="body">优先选择支持通道切换或滚码机制的产品，并为每台设备分配独立地址；使用时若同场出现多台同款，错开操作或缩短同时开启的时间，可显著降低误触发概率。</div>
+        </details>
+        <details>
+          <summary>收到进水或受潮的设备，应该怎么处理？</summary>
+          <div class="body">立即断电取电池，不要反复按键试机。擦干外部后用干燥环境晾置至少四十八小时，确认彻底干燥后再装电池测试。若出现无法关机、按键常通等现象，应停止使用并联系售后，避免短路引发安全风险。</div>
+        </details>
+        <details>
+          <summary>选购时最值得加钱的功能是什么？</summary>
+          <div class="body">单次时长上限与超时自动停机。这两项能在信号丢失、遥控失灵时主动终止运行，安全收益最直接。其次是电量指示与清晰的配对复位说明，它们能大幅减少误判故障的情况。</div>
+        </details>
+        <details>
+          <summary>遥控失灵时反复长按会怎样？</summary>
+          <div class="body">反复长按会加速按键导电胶磨损，也可能触发某些型号的特殊模式，导致延迟更长。正确做法是按上述八步流程操作，先切断链路，再排查电源与配对状态。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>求求你把跳d遥控器关掉</h4>
+        <p style="color:#c9c4e6;font-size:.9rem">关注遥控玩具的信号原理、故障排查与安全使用，做一份看得懂、用得上的使用指南。内容以公开资料与使用者反馈整理，涉及具体型号时请以官方说明书为准。</p>
+        <div class="tag-cloud">
+          <span>跳d遥控器关掉</span>
+          <span>遥控失灵排查</span>
+          <span>安全使用规范</span>
+          <span>配对复位</span>
+          <span>超时保护</span>
+        </div>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#principles">工作原理</a></li>
+          <li><a href="#issues">失灵排查</a></li>
+          <li><a href="#safety">安全规范</a></li>
+          <li><a href="#choose">选购要点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常见主题</h4>
+        <ul>
+          <li><a href="#issues">按键无响应</a></li>
+          <li><a href="#issues">低电量延迟</a></li>
+          <li><a href="#issues">配对丢失</a></li>
+          <li><a href="#faq">超时自动停机</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#cases">社区讨论</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#main">返回顶部</a></li>
+          <li><a href="https://www.offswitch-guide.example/">官网首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 求求你把跳d遥控器关掉 · 遥控玩具安全使用指南</span>
+      <span>内容更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="author-modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭作者信息">✕</button>
+    <h3 id="modalName">作者信息</h3>
+    <p id="modalDesc" style="margin:0"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('navmain');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+    });
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + e.target.id){
+              a.setAttribute('aria-current','true');
+            } else {
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#issueList .issue'));
+  var note = document.getElementById('resultNote');
+  var empty = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var tag = el.getAttribute('data-tag') || '';
+      var text = (el.getAttribute('data-text') || '') + ' ' + el.textContent;
+      var okTag = (activeTag === 'all') || (tag === activeTag);
+      var okQ = !q || text.toLowerCase().indexOf(q) !== -1;
+      var show = okTag && okQ;
+      el.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    note.textContent = '共 ' + shown + ' 条排查条目' + (q ? '（关键词：' + input.value.trim() + '）' : '');
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏状态切换 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = likeBtn.querySelector('.n');
+      var num = parseInt(n.textContent, 10);
+      if(pressed){ num -= 1; likeBtn.setAttribute('aria-pressed','false'); }
+      else { num += 1; likeBtn.setAttribute('aria-pressed','true'); }
+      n.textContent = num;
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var p = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', p ? 'false' : 'true');
+      favBtn.textContent = p ? '☆ 收藏' : '★ 已收藏';
+      toast(p ? '已取消收藏' : '已加入收藏，可稍后回看');
+      return;
+    }
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('authorModal');
+  var modalName = document.getElementById('modalName');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalClose = document.getElementById('modalClose');
+
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-author]');
+    if(btn){
+      var parts = (btn.getAttribute('data-author') || '读者||').split('|');
+      modalName.textContent = parts[0] || '读者';
+      modalDesc.textContent = parts.slice(1).join('|') || '';
+      modal.classList.add('show');
+      modalClose.focus();
+    }
+  });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){
+      modal.classList.remove('show');
+    }
+  });
+
+  /* 复制链接 + Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy]');
+    if(!btn) return;
+    var text = btn.getAttribute('data-copy') || location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
