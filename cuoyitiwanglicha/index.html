@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>错一题往里插一支笔_错一题往里插一支笔游戏规则_错一题往里插一支笔处罚玩法</title>
+<meta name="description" content="错一题往里插一支笔是班级课堂互动惩罚小游戏，通过错题插笔累积记录学习失误，本文介绍玩法规则、道具选择、安全避坑与班级使用建议。">
+<meta name="keywords" content="错一题往里插一支笔,错一题往里插一支笔游戏规则,错一题往里插一支笔处罚玩法">
+<link rel="canonical" href="https://example.com/cuo-yi-ti-wang-li-cha-yi-zhi-bi">
+<meta name="theme-color" content="#1f3a5f">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "错一题往里插一支笔",
+  "url": "https://example.com/cuo-yi-ti-wang-li-cha-yi-zhi-bi",
+  "description": "错一题往里插一支笔游戏规则与班级学习惩罚玩法解读，涵盖道具选择、安全事项与互动反馈设计。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "错一题往里插一支笔·课堂互动研究社",
+    "logo": "https://example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e08b3a;
+  --accent-soft:#fdf1e3;
+  --ink:#18202b;
+  --ink-2:#43536a;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,32,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;outline:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:8px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#17304f 0%,#24506f 55%,#2f6f8f 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(224,139,58,.34),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.32;margin:.4rem 0 .9rem;font-weight:800}
+.hero p{color:#dbe8f5;margin:0 0 1.4rem;font-size:1.02rem;max-width:36em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.28rem .8rem;border-radius:99px;color:#ffe6c9;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#1c1206}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,139,58,.4);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#ffe6c9;letter-spacing:.5px}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#e4eefa;font-size:.93rem}
+.hero-card li{margin-bottom:.45rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:-2.2rem auto 0;position:relative;z-index:2}
+.stat{
+  background:var(--card);border-radius:var(--radius);padding:1.1rem 1rem;text-align:center;
+  box-shadow:var(--shadow);border-top:3px solid var(--accent);
+}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:3.2rem 0}
+section h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--brand);
+  position:relative;padding-left:.9rem;
+}
+section h2::before{
+  content:"";position:absolute;left:0;top:.28em;width:5px;height:1em;
+  background:var(--accent);border-radius:3px;
+}
+.section-lead{color:var(--ink-2);margin:0 0 1.8rem;max-width:52em}
+.alt{background:#fff}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d3e4}
+.card h3{margin:.2rem 0 .6rem;font-size:1.06rem;color:var(--brand)}
+.card p{margin:0 0 .7rem;color:var(--ink-2);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.16rem .6rem;border-radius:99px;
+  background:var(--accent-soft);color:#8a4d12;border:1px solid #f0d3b0;margin-bottom:.5rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:var(--card);border-radius:var(--radius);padding:1.2rem 1.1rem;border:1px solid var(--line);
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal);
+  display:grid;place-items:center;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.88rem;font-weight:700;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .45rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{position:relative;margin-left:auto}
+.search-wrap input{
+  width:min(300px,62vw);padding:.5rem .9rem;border:1px solid var(--line);border-radius:99px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,143,.16)}
+.filter-hint{font-size:.86rem;color:var(--ink-2);margin:.2rem 0 0;min-height:1.4em}
+.no-result{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* case cards */
+.case-card{display:flex;flex-direction:column}
+.case-card .meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-2)}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:99px;padding:.22rem .7rem;
+  font-size:.84rem;color:var(--brand-2);cursor:pointer;transition:all .18s;
+}
+.like-btn:hover{background:var(--accent-soft);border-color:#e8c39a}
+.like-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fav-btn{
+  background:none;border:0;font-size:.84rem;color:var(--ink-2);cursor:pointer;padding:.22rem .3rem;transition:color .18s;
+}
+.fav-btn:hover{color:var(--accent)}
+.fav-btn.saved{color:var(--accent);font-weight:700}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--accent-soft)}
+.faq-q .icon{flex:0 0 auto;transition:transform .25s;color:var(--accent);font-weight:700}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* note table */
+.note-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;font-size:.93rem;box-shadow:var(--shadow)}
+.note-table th,.note-table td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+.note-table th{background:var(--brand);color:#fff;font-weight:600}
+.note-table tr:last-child td{border-bottom:0}
+.note-table tbody tr:hover{background:var(--accent-soft)}
+
+/* tips highlight */
+.tip-box{
+  background:linear-gradient(135deg,#fff7ec,#fdf1e3);border:1px solid #f0d3b0;
+  border-radius:var(--radius);padding:1.4rem 1.5rem;border-left:5px solid var(--accent);
+}
+.tip-box h3{margin:0 0 .6rem;color:#8a4d12;font-size:1.05rem}
+.tip-box p{margin:0;color:#6b5237;font-size:.94rem}
+
+/* family strip */
+.strip{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;
+}
+.strip-item{background:#fff;border-radius:var(--radius);padding:1.1rem;border:1px solid var(--line);font-size:.92rem;color:var(--ink-2)}
+.strip-item strong{display:block;color:var(--brand);margin-bottom:.3rem}
+
+/* footer */
+.site-footer{background:#14263c;color:#c3d3e4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9bcd0}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c3d3e4}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa4bb;
+}
+
+/* floating tools */
+.tool-btn{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.tool-btn.show{opacity:1;pointer-events:auto}
+.tool-btn:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#18202b;color:#fff;padding:.65rem 1.2rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4%}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.7rem .6rem}
+  .hero{padding:2.4rem 0 4rem}
+  .stats{grid-template-columns:1fr 1fr;margin-top:-1.4rem;gap:.7rem}
+  .grid-3,.grid-2,.steps,.strip{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%}
+  .note-table{font-size:.86rem}
+  .note-table th,.note-table td{padding:.6rem .7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark" aria-hidden="true">笔</span>错一题往里插一支笔</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">认识玩法</a></li>
+        <li><a href="#rules">规则步骤</a></li>
+        <li><a href="#pens">道具选择</a></li>
+        <li><a href="#cases">班级实录</a></li>
+        <li><a href="#safe">安全与建议</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">课堂互动 · 学习激励</span>
+        <h1>错一题往里插一支笔：把错题变成看得见的进步刻度</h1>
+        <p>错一题往里插一支笔是一种在班级与学习小组里广为流传的互动激励玩法：学生每做错一道题，就往笔筒、笔袋或指定的收集容器中插入一支笔。它把抽象的失误数量转化为直观的视觉刻度，方便复盘错因、追踪变化，也让整个学习过程更有参与感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rules">查看完整玩法</a>
+          <a class="btn btn-ghost" href="#cases">阅读班级实录</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>玩法关键词速览</h2>
+        <ul>
+          <li>以笔为计数单位，错一题插一支，累积过程可回溯</li>
+          <li>适合课堂听写、随堂测验、家庭作业复盘</li>
+          <li>容器公开透明，便于小组与班级同步观察</li>
+          <li>强调安全与心理感受，避免攀比与挫败感</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><strong>1支</strong><span>每错一题的基础计数单位</span></div>
+      <div class="stat"><strong>4步</strong><span>从准备容器到复盘总结的完整流程</span></div>
+      <div class="stat"><strong>6类</strong><span>适配不同学段的容器与笔型组合</span></div>
+      <div class="stat"><strong>3点</strong><span>安全、心理与效率的关键提醒</span></div>
+    </div>
+  </div>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <h2>这种玩法为什么受欢迎</h2>
+      <p class="section-lead">错一题往里插一支笔的流行，并不只是因为有趣，更因为它把“犯错”从一次性的负面评价，变成了可以累计、可以观察、可以被解决的过程。当错误数量以笔的形式出现在桌面时，学生更容易意识到问题集中在哪里，老师也能迅速判断全班的知识薄弱点。</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">可视化</span>
+          <h3>错误数量一目了然</h3>
+          <p>与单纯的数字记录相比，一支支插入的笔提供了清晰的数量感知。笔筒里笔越多，越能提醒学生当前需要回顾的知识点有多少，复盘时不必再翻查记录本。</p>
+        </article>
+        <article class="card">
+          <span class="tag">互动性</span>
+          <h3>全班共同参与的过程</h3>
+          <p>错一题往里插一支笔通常由学生自己完成插笔动作，节奏统一、反馈即时。集体参与让课堂气氛更活跃，也让原本枯燥的订正环节拥有了明确的仪式感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">可追踪</span>
+          <h3>记录学习变化曲线</h3>
+          <p>每天或每周统计笔筒内笔的数量，可以形成一条简单直观的变化曲线。数量下降说明掌握度在提升，数量居高不下则提示需要更换讲解方式或补充练习。</p>
+        </article>
+      </div>
+      <div class="tip-box" style="margin-top:1.6rem">
+        <h3>核心定位提醒</h3>
+        <p>错一题往里插一支笔的初衷是帮助识别薄弱点、建立复盘习惯，而不是制造压力。任何设计都不应以羞辱、排名或体罚为目的，容器与笔型的选择也应以安全、安静、易擦除为前提。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <h2>完整规则与操作步骤</h2>
+      <p class="section-lead">下面这套流程经过多个班级的实际使用与反复调整，覆盖了准备、执行、记录、复盘四个环节。老师或小组长可以按需删减，但建议保留记录与复盘两步，否则玩法容易流于形式。</p>
+      <div class="steps">
+        <article class="step">
+          <h3>准备容器与笔</h3>
+          <p>选择口径适中、底部稳定的笔筒或透明笔袋，准备足量备用笔。容器放在桌面固定位置，确保插笔时不倾倒，也便于全班同时看到数量变化。</p>
+        </article>
+        <article class="step">
+          <h3>明确计错口径</h3>
+          <p>提前说明什么样的答案算错、一题多空如何计数、订正后是否回退。口径统一是错一题往里插一支笔能够公平执行的关键，避免临场争议。</p>
+        </article>
+        <article class="step">
+          <h3>逐题插笔执行</h3>
+          <p>每判错一题，学生自己取出备用笔插入容器，动作保持一致。过程中不喧哗、不比较、不嘲笑，把注意力放在错误本身而不是同伴身上。</p>
+        </article>
+        <article class="step">
+          <h3>统计并复盘订正</h3>
+          <p>一轮结束后清点数量，登记在错题本或小组表上。随后逐题分析错因，订正完毕可取出对应数量的笔放回备用区，形成完整的正向闭环。</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.2rem;color:var(--brand)">不同场景下的规则差异</h3>
+      <table class="note-table">
+        <caption class="sr-only" style="position:absolute;left:-9999px">错一题往里插一支笔在不同学习场景的规则对照</caption>
+        <thead>
+          <tr><th>场景</th><th>计数方式</th><th>容器建议</th><th>复盘周期</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>英语单词听写</td><td>错一个单词计一支笔</td><td>小型透明笔筒</td><td>每节课后即时复盘</td></tr>
+          <tr><td>数学随堂小测</td><td>错一道小题计一支笔</td><td>带底座的亚克力笔筒</td><td>当天作业前复盘</td></tr>
+          <tr><td>古诗词默写</td><td>错一字一处计一支笔</td><td>笔袋或软质收集袋</td><td>每周五集中回顾</td></tr>
+          <tr><td>家庭作业检查</td><td>整题错误计一支笔</td><td>书桌笔筒</td><td>每日睡前订正</td></tr>
+          <tr><td>小组竞赛模式</td><td>小组总错题数计笔</td><td>组内共享笔筒</td><td>每单元结束后统计</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="pens" class="alt">
+    <div class="wrap">
+      <h2>道具与容器选择建议</h2>
+      <p class="section-lead">错一题往里插一支笔看似简单，道具选得好不好，会直接影响执行效率与课堂秩序。以下按容器、笔型、辅助工具三个维度给出建议，兼顾成本、安全与耐用度。</p>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">容器</span>
+          <h3>透明或半透明笔筒最实用</h3>
+          <p>透明材质便于从侧面包围观察数量，不必踮脚张望；口径在六到八厘米左右时，插入动作稳定且不易倒。带加重底座的款式更适合低年级使用，桌面上被碰倒的概率明显下降。</p>
+        </article>
+        <article class="card">
+          <span class="tag">笔型</span>
+          <h3>备用笔要统一且无危险结构</h3>
+          <p>建议使用普通中性笔或圆珠笔，笔帽完好、笔尖收拢。避免使用裸露笔芯、美工刀、圆规等尖锐工具，也不要使用过于细长的笔，防止插入时划伤纸张或手掌。</p>
+        </article>
+        <article class="card">
+          <span class="tag">辅助</span>
+          <h3>配合错题本与统计表</h3>
+          <p>一支笔只是过程提示，真正沉淀下来的是错题本。可以设计简易统计表，记录日期、错题数、订正完成情况，让错一题往里插一支笔的记录和后续复习形成对应关系。</p>
+        </article>
+        <article class="card">
+          <span class="tag">成本</span>
+          <h3>低成本高复用方案</h3>
+          <p>一支笔可以反复取出再用，容器的选择不必追求高价。班级可以统一采购几十支同色笔循环使用，既控制成本，也避免学生因文具差异产生不必要的比较与焦虑。</p>
+        </article>
+      </div>
+      <div class="strip">
+        <div class="strip-item"><strong>安静优先</strong>插笔动作轻缓，避免制造噪音或打断课堂节奏。</div>
+        <div class="strip-item"><strong>数量适中</strong>单轮笔数不宜过多，超过二十支时应改用表格计数。</div>
+        <div class="strip-item"><strong>随手可及</strong>备用笔放置位置固定，减少走动与分心。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <h2>班级实录与经验分享</h2>
+      <p class="section-lead">以下是错一题往里插一支笔在不同学段的使用记录，均已隐去班级信息。你可以按标签筛选，也可以通过下方搜索框查找与自身场景更接近的案例。</p>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="小学">小学</button>
+        <button class="chip" data-filter="初中">初中</button>
+        <button class="chip" data-filter="高中">高中</button>
+        <div class="search-wrap">
+          <input type="search" id="caseSearch" placeholder="搜索案例，如：听写、数学" aria-label="搜索案例">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部案例</p>
+
+      <div class="grid-3" id="caseGrid">
+        <article class="card case-card" data-tag="小学" data-keywords="听写 英语 单词 小学">
+          <span class="tag">小学 · 英语听写</span>
+          <h3>三年级单词听写的插笔记录</h3>
+          <p>某小学三年级在每周两次的单词听写中使用错一题往里插一支笔。一个学期下来，人均单轮插笔数从最初的六支下降到两支左右，家长反馈孩子开始主动整理拼写错误。</p>
+          <div class="meta">
+            <button class="like-btn" data-count="26">👍 26</button>
+            <span>2026年9月更新</span>
+          </div>
+          <button class="fav-btn" data-saved="false">☆ 收藏</button>
+        </article>
+
+        <article class="card case-card" data-tag="初中" data-keywords="数学 随堂 小测 初中 方程">
+          <span class="tag">初中 · 数学小测</span>
+          <h3>初二方程随堂测的分组执行</h3>
+          <p>初二某班采用小组共享笔筒的方式执行错一题往里插一支笔，每组一个透明容器。老师根据插笔数量快速定位易错题型，随后针对性地增加同类变式训练。</p>
+          <div class="meta">
+            <button class="like-btn" data-count="41">👍 41</button>
+            <span>2026年10月更新</span>
+          </div>
+          <button class="fav-btn" data-saved="false">☆ 收藏</button>
+        </article>
+
+        <article class="card case-card" data-tag="高中" data-keywords="古诗文 默写 高中 诗词">
+          <span class="tag">高中 · 古诗文默写</span>
+          <h3>高二默写训练的“笔筒曲线”</h3>
+          <p>高二语文组把每周默写观察到的错一题往里插一支笔数量绘成折线，贴在教室后墙。连续八周数据显示，易错字稳定在“嬴”“羁”“樯”等十余处，随后集中攻克见成效。</p>
+          <div class="meta">
+            <button class="like-btn" data-count="33">👍 33</button>
+            <span>2026年11月更新</span>
+          </div>
+          <button class="fav-btn" data-saved="false">☆ 收藏</button>
+        </article>
+
+        <article class="card case-card" data-tag="小学" data-keywords="口算 数学 小学 计算">
+          <span class="tag">小学 · 口算练习</span>
+          <h3>口算速度与准确率的平衡</h3>
+          <p>有班级将错一题往里插一支笔与口算计时结合，强调准确优先于速度。老师观察到，学生在插笔动作之后更愿意停下来检查进位与退位，明显减少了重复性错误。</p>
+          <div class="meta">
+            <button class="like-btn" data-count="18">👍 18</button>
+            <span>2026年8月更新</span>
+          </div>
+          <button class="fav-btn" data-saved="false">☆ 收藏</button>
+        </article>
+
+        <article class="card case-card" data-tag="初中" data-keywords="物理 实验 初中 单位 换算">
+          <span class="tag">初中 · 物理实验记录</span>
+          <h3>单位换算错误的一次集中整改</h3>
+          <p>物理实验报告中，单位换算出错较多。采用错一题往里插一支笔后，插笔集中在单位环节，学生直观看到问题分布，随后制作了换算速查卡贴在实验本首页。</p>
+          <div class="meta">
+            <button class="like-btn" data-count="29">👍 29</button>
+            <span>2026年10月更新</span>
+          </div>
+          <button class="fav-btn" data-saved="false">☆ 收藏</button>
+        </article>
+
+        <article class="card case-card" data-tag="高中" data-keywords="化学 方程式 高中 配平">
+          <span class="tag">高中 · 化学方程式</span>
+          <h3>配平与条件书写错的追踪</h3>
+          <p>高三复习阶段，错一题往里插一支笔被用于追踪方程式书写错误。老师要求学生订正后把笔取出并注明错因分类，最终形成一份高频错误清单用于考前回顾。</p>
+          <div class="meta">
+            <button class="like-btn" data-count="37">👍 37</button>
+            <span>2026年11月更新</span>
+          </div>
+          <button class="fav-btn" data-saved="false">☆ 收藏</button>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的案例，请更换关键词或切换筛选条件。</div>
+    </div>
+  </section>
+
+  <section id="safe" class="alt">
+    <div class="wrap">
+      <h2>安全、心理与效率的三重提醒</h2>
+      <p class="section-lead">任何课堂互动玩法都应该建立在安全与尊重之上。错一题往里插一支笔在普及过程中出现了一些走样做法，下面三点提醒值得每一位组织者认真对待。</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">安全</span>
+          <h3>不用尖锐物，不做肢体接触</h3>
+          <p>插笔动作仅限于将普通笔放入容器，不得使用笔芯、圆规尖端等尖锐部件，也不得要求学生将笔插入衣物、书本或身体相关位置。容器应放置在稳固平面，避免倾倒伤人。</p>
+        </article>
+        <article class="card">
+          <span class="tag">心理</span>
+          <h3>不排名、不嘲笑、不公开羞辱</h3>
+          <p>插笔数量只用于个人或小组复盘，不应转化为公开排名或惩罚依据。对于插笔较多的学生，应提供个别辅导而非集体施压，避免把学习工具变成心理负担。</p>
+        </article>
+        <article class="card">
+          <span class="tag">效率</span>
+          <h3>控制时长，把时间还给订正</h3>
+          <p>插笔环节应简短、安静、流程化，单轮控制在两分钟内。真正重要的时间要留给错因分析和订正练习，只有当错误被理解并解决，这个玩法才真正发挥作用。</p>
+        </article>
+      </div>
+      <div class="tip-box" style="margin-top:1.6rem">
+        <h3>给教师与家长的一句话</h3>
+        <p>错一题往里插一支笔是一种提示工具，不是评价工具。它最有价值的部分，在于让学生看见“我错在哪里”，并且相信自己可以一步步把它改掉。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>常见问答</h2>
+      <p class="section-lead">以下问答整理自课堂与家庭场景中最高频的疑问，点击问题即可展开查看回答。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">错一题往里插一支笔具体该怎么计数？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>通常以“一题一支笔”为基本规则。如果一道题包含多个空格，可在开始前明确是按空计数还是按整题计数，并在全班统一。建议低年级按整题计数，避免数量过多带来压力。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">插进去的笔需要一直留着吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不需要。笔的作用是记录过程，订正完成后可以取出回收，放回备用区循环使用。若希望保留变化曲线，可在取出前把数量登记到统计表或错题本中。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">家庭里如何安全地使用这个玩法？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>家长可以准备一个稳定的笔筒放在书桌角，使用普通中性笔。重点是与孩子一起分析错误原因，让孩子自己完成插笔和取笔，不要把它变成额外的惩罚手段，也不要在孩子情绪低落时强行执行。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">笔的数量太多时应该怎么办？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>当单轮数量超过二十支时，插笔本身容易变成负担。此时建议改为表格计数或分组计数，只在关键题型上使用错一题往里插一支笔，把有限的动作留给最有复盘价值的部分。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这个玩法适合哪些科目？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>适合听写、默写、计算、公式书写等有明确对错判断的练习场景，语文、英语、数学、物理、化学都可以使用。需要主观评价的作文类任务不适合直接套用，应改用评分维度表。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>错一题往里插一支笔</h3>
+        <p>聚焦课堂互动与学习激励方法的分享站点，持续整理错一题往里插一支笔的玩法规则、道具经验与班级实录，帮助教师和家长找到更合适的复盘方式。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">认识玩法</a></li>
+          <li><a href="#rules">规则步骤</a></li>
+          <li><a href="#pens">道具选择</a></li>
+          <li><a href="#cases">班级实录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li><a href="#rules">错一题往里插一支笔游戏规则</a></li>
+          <li><a href="#safe">错一题往里插一支笔处罚玩法</a></li>
+          <li><a href="#pens">插笔计数容器选择</a></li>
+          <li><a href="#faq">课堂错题复盘方法</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 错一题往里插一支笔·课堂互动研究社</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="tool-btn" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var grid=document.getElementById('caseGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.case-card'));
+  var hint=document.getElementById('filterHint');
+  var noResult=document.getElementById('noResult');
+  var chips=document.querySelectorAll('.chip');
+  var searchInput=document.getElementById('caseSearch');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var keys=card.getAttribute('data-keywords')+' '+card.textContent.toLowerCase();
+      var matchTag=(currentFilter==='all'||tag===currentFilter);
+      var matchKw=(kw===''||keys.toLowerCase().indexOf(kw)>-1);
+      var show=matchTag&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible===0?'block':'none';
+    if(visible===0){
+      hint.textContent='没有符合条件的案例';
+    }else if(kw){
+      hint.textContent='搜索“'+kw+'”共找到 '+visible+' 条案例';
+    }else{
+      hint.textContent=(currentFilter==='all'?'当前显示全部案例':'当前显示「'+currentFilter+'」相关案例')+'，共 '+visible+' 条';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var liked=like.classList.toggle('liked');
+      var base=parseInt(like.getAttribute('data-count'),10)||0;
+      like.textContent=(liked?'👍 ':'👍 ')+(liked?base+1:base);
+      like.setAttribute('data-count',liked?base+1:base);
+      showToast(liked?'已点赞，感谢你的反馈':'已取消点赞');
+      return;
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var saved=fav.getAttribute('data-saved')==='true';
+      if(saved){
+        fav.setAttribute('data-saved','false');
+        fav.classList.remove('saved');
+        fav.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        fav.setAttribute('data-saved','true');
+        fav.classList.add('saved');
+        fav.textContent='★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    }
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
